@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Данные (папки с большими файлами)
+delta/
+checkpoints/
+test_output/
+*.parquet
+*.crc
+_delta_log/
+
+# Docker
+.docker/
+*.vhdx
+
+# Anaconda
+.anaconda/
+.conda/
+.condarc
+.continuum/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Конфиденциальное
+*.env
+*.key
+*.pem
+*.crt
+
+# Файлы IDE
+.vscode/
+.idea/
+*.iml
+
+# Большие JAR-файлы (их лучше не загружать в GitHub)
+jars/*.jar
+
+# Виртуальные окружения
+dashboard_env/
+venv/
+.venv/
+env/
+
+# Файлы Jupyter (если не хотите их хранить)
+*.ipynb
+
+# Большие папки с данными
+delta/
+checkpoints/
+test_output/
+
+# Логи и временные файлы
+*.log
+*.tmp
